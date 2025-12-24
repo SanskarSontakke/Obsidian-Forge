@@ -1,7 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="Google AI Studio Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # Obsidian Forge
 
 Obsidian Forge is an AI-powered video generation tool that leverages Google's Gemini API to transform text prompts into fully realized videos. It intelligently plans story scenes, generates consistent imagery, creates voiceover narration, and assembles everything into a downloadable video with optional background music.
