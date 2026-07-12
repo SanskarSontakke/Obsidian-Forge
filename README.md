@@ -33,8 +33,8 @@ Obsidian Forge is an AI-powered video generation tool that leverages Google's Ge
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd obsidian-forge
+    git clone https://github.com/SanskarSontakke/Obsidian-Forge
+    cd Obsidian-Forge
     ```
 
 2.  **Install dependencies:**
